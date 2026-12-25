@@ -1,0 +1,28 @@
+{
+  "audio_threshold": 0.01,
+  "vocabulary": "NSW emergency radio. FireCom, Red Red Red, blue message, green message, Code 1, Code 3, pumper, tanker, Ambulance, RFS, mayday.",
+  "talkgroups": {
+    "10001": {"name": "EXAMPLE FRNSW dispatch", "agency": "FRNSW"},
+    "10002": {"name": "EXAMPLE RFS ops", "agency": "RFS"},
+    "10003": {"name": "EXAMPLE Ambulance", "agency": "AMB"}
+  },
+  "radios": {
+    "1234567": "EXAMPLE Pumper 001"
+  },
+  "spoken_aliases": {
+    "\\btact (0?1|one)\\b": "Tactical channel 1"
+  },
+  "priorities": [
+    {"agency": "ANY", "level": 1, "label": "MAYDAY", "pattern": "\\bmay ?day\\b"},
+    {"agency": "ANY", "level": 1, "label": "RED", "pattern": "\\bred\\W+red\\b|\\bred message\\b"},
+    {"agency": "ANY", "level": 1, "label": "DURESS", "pattern": "\\bduress\\b|\\burgent assistance\\b"},
+    {"agency": "FRNSW", "level": 2, "label": "WHITE", "pattern": "\\bwhite (message|code)\\b"},
+    {"agency": "FRNSW", "level": 3, "label": "BLUE", "pattern": "\\bblue\\b"},
+    {"agency": "FRNSW", "level": 4, "label": "GREEN", "pattern": "\\bgreen\\b"},
+    {"agency": "FRNSW", "level": 5, "label": "YELLOW", "pattern": "\\byellow\\b"},
+    {"agency": "RFS", "level": 2, "label": "WHITE", "pattern": "\\bwhite (message|code)\\b"},
+    {"agency": "RFS", "level": 3, "label": "BLUE", "pattern": "\\bblue\\b"},
+    {"agency": "AMB", "level": 1, "label": "1A", "pattern": "\\b(1|one) ?(a\\b|alpha)"},
+    {"agency": "AMB", "level": 2, "label": "1B/1C", "pattern": "\\b(1|one) ?(b\\b|bravo|c\\b|charlie)"}
+  ]
+}
