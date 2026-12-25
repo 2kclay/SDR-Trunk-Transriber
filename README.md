@@ -35,7 +35,7 @@ Download `scanner_timeline.py` and `rules.json` into the same folder, then run:
 pip install faster-whisper sounddevice numpy "av<19"
 python scanner_timeline.py
 ```
-You may need to run 'pip install "av<19"' if you have the below error when trying to transcribe audio
+You may need to run `pip install "av<19"` if you have the below error when trying to transcribe audio
 
 `av<19` matters: PyAV 19 causes an `unexpected keyword argument 'metadata_errors'` error with faster-whisper 1.2.1.
 
