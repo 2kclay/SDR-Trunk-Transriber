@@ -6,7 +6,7 @@ Speech-to-text timeline for [SDRTrunk](https://github.com/DSheirer/sdrtrunk) P25
 
 ## Purpose
 
-Busy radio channels are hard to follow. Scanner Timeline turns SDRTrunk calls into a searchable text log, highlights priority messages and lets you replay, keep or discard recordings.
+Busy radio channels are hard to follow. SDR Trunk Transcriber turns SDRTrunk calls into a searchable text log, highlights priority messages and lets you replay, keep or discard recordings.
 
 It's a hobby tool. **Don't use it for emergency response or safety decisions.** For emergencies call 000, and for official fire information use the NSW RFS.
 
@@ -35,6 +35,7 @@ Download `scanner_timeline.py` and `rules.json` into the same folder, then run:
 pip install faster-whisper sounddevice numpy "av<19"
 python scanner_timeline.py
 ```
+You may need to run pip install "av<19" if you have the below error when trying to transcribe audio
 
 `av<19` matters: PyAV 19 causes an `unexpected keyword argument 'metadata_errors'` error with faster-whisper 1.2.1.
 
