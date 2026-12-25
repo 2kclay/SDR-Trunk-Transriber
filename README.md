@@ -4,6 +4,16 @@ Speech-to-text timeline for [SDRTrunk](https://github.com/DSheirer/sdrtrunk) P25
 
 > **Vibe coded with Claude.** This project was built by describing what I wanted to Claude, Anthropic's AI model. It's an early version, so review the code and test it before relying on it.
 
+
+## Disclaimer
+> **Vibe coded with Claude.** This project was built by describing what I wanted to Claude, Anthropic's AI model. It's an early version, so review the code and test it before relying on it.
+
+The speech to text engine is not 100% reliable. This is due to the radio channels not having the best quality using P25 encoding.
+
+## Future Releases
+
+Please update these files with your own features that you would want or drop a comment and let me know what you would like added and I'll see what I can do!
+
 ## Purpose
 
 Busy radio channels are hard to follow. SDR Trunk Transcriber turns SDRTrunk calls into a searchable text log, highlights priority messages and lets you replay, keep or discard recordings.
