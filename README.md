@@ -1,4 +1,4 @@
-# Scanner Timeline
+# SDR Trunk Transciber
 
 Speech-to-text timeline for [SDRTrunk](https://github.com/DSheirer/sdrtrunk) P25 recordings on Windows, set up with NSW emergency services (Ambulance, Fire and Rescue NSW, NSW RFS) in mind.
 
